@@ -8,7 +8,7 @@ const TX={
  wd:['Дней с уроками','ימי לימוד','Days learning'],from:['Записка от подруги','פתק מהחברה הישראלית','A note from your Israeli friend'],n1:['Вы стали ещё ближе к разговору с Рахелью.','עוד קצת, ותדברי עם רחל בעברית.','You’re closer to talking with Rachel.'],n0:['Начнём с маленького шага.','נתחיל מצעד קטן.','Let’s start with one small step.'],
  n1t:['Дальше вас ждёт урок','השיעור הבא שמחכה לך:','Next up is'],n0t:['Попробуйте урок','אפשר להתחיל עם','You could begin with'],re:['Повторить','לחזור על שיעור','Review'],mine:['Я уже умею сказать','אני כבר יודעת להגיד','I can already say'],mine0:['После первого урока здесь появятся ваши фразы.','אחרי השיעור הראשון יופיעו כאן המשפטים שלך.','Your sentences will appear here after the first lesson.'],
  rate:['Скорость речи','מהירות ההקראה','Speaking speed'],notyet:['Ещё не пройден','עוד לא נעשה','Not taken yet'],go:['Начать','להתחיל','Start'],units:['Занятия','יחידות','Units'],
- app:['Иврит для работы','עברית לעבודה','Hebrew for work'],pts:['очков','נקודות','points'],slow:['Медленно','לאט','Slow'],norm:['Обычно','רגיל','Normal'],
+ app:['mila','mila','mila'],pts:['очков','נקודות','points'],slow:['Медленно','לאט','Slow'],norm:['Обычно','רגיל','Normal'],
  q1:['Что я еду делать в Израиле?','מה אני הולכת לעשות בארץ?','What will I be doing in Israel?'],q2:['Когда я приезжаю?','מתי אני מגיעה?','When do I arrive?'],
  hi:['Здравствуйте! Два вопроса, и ваш план готов.','שלום! שתי שאלות, והתוכנית שלך מוכנה.','Hello! Two questions and your plan is ready.'],
  soon:['скоро','בקרוב','soon'],start:['Начать урок','להתחיל שיעור','Start lesson'],next:['Дальше','הלאה','Continue'],back:['Назад','חזרה','Back'],
